@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Harbour Cup — Ember Foxes vs Azure Herons</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #0b1f14; min-height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; box-sizing: border-box; }
+  h1 { color: #fde68a; margin: 0; font-size: 22px; letter-spacing: 1px; }
+  #game {
+    width: min(960px, 96vw); height: auto; aspect-ratio: 960 / 600;
+    border-radius: 10px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    background: #1d5c2e; cursor: crosshair; display: block;
+  }
+  #start-btn {
+    background: #e8632c; color: #fff; border: none; border-radius: 8px;
+    font-size: 16px; font-weight: 700; padding: 10px 26px; cursor: pointer;
+  }
+  #start-btn:hover { background: #f07543; }
+  p.help { color: rgba(255, 255, 255, 0.75); margin: 0; font-size: 14px; text-align: center; }
+</style>
+</head>
+<body>
+  <h1>HARBOUR CUP</h1>
+  <canvas id="game" width="960" height="600"></canvas>
+  <button id="start-btn" type="button">Kick off</button>
+  <p class="help">You are the Ember Foxes (orange). Move with WASD or arrows, shoot with Space, pass with F or a mouse click, sprint with Shift.</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
