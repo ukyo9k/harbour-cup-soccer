@@ -44,6 +44,7 @@ if (existsSync(join(here, 'screenshots'))) {
 
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
+  console.log('harbour-cup: dossier written');
 } catch (err) {
   if (err instanceof DossierError) {
     console.error(`main.ts: no dossier.json written: ${err.message}`);
